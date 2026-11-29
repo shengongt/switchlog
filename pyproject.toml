@@ -2,7 +2,7 @@
 requires = ["hatchling"]
 build-backend = "hatchling.build"
 [project]
-name = "switchlog"
+name = "switchlog-snapshots"
 version = "0.1.0"
 description = "Save and resume context snapshots when you switch tasks."
 readme = "README.md"
